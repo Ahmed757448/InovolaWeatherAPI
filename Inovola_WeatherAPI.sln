@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Inovola_WeatherAPI", "Inovola_WeatherAPI.csproj", "{BF0B2CD5-9D14-4AA7-A585-3FC4B5C7CD00}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infrastructure", "Infrastructure\Infrastructure.csproj", "{95B16DB0-9AED-46D6-94C2-CFF35ADDED87}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Application", "Application\Application.csproj", "{5768B0B0-24BD-4DBE-8712-DEF77F005A61}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "Domain\Domain.csproj", "{6BB8879F-C03F-44D5-88CA-242CE296BDDD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BF0B2CD5-9D14-4AA7-A585-3FC4B5C7CD00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF0B2CD5-9D14-4AA7-A585-3FC4B5C7CD00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF0B2CD5-9D14-4AA7-A585-3FC4B5C7CD00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF0B2CD5-9D14-4AA7-A585-3FC4B5C7CD00}.Release|Any CPU.Build.0 = Release|Any CPU
+		{95B16DB0-9AED-46D6-94C2-CFF35ADDED87}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{95B16DB0-9AED-46D6-94C2-CFF35ADDED87}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{95B16DB0-9AED-46D6-94C2-CFF35ADDED87}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{95B16DB0-9AED-46D6-94C2-CFF35ADDED87}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5768B0B0-24BD-4DBE-8712-DEF77F005A61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5768B0B0-24BD-4DBE-8712-DEF77F005A61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5768B0B0-24BD-4DBE-8712-DEF77F005A61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5768B0B0-24BD-4DBE-8712-DEF77F005A61}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6BB8879F-C03F-44D5-88CA-242CE296BDDD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6BB8879F-C03F-44D5-88CA-242CE296BDDD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6BB8879F-C03F-44D5-88CA-242CE296BDDD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6BB8879F-C03F-44D5-88CA-242CE296BDDD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {751F9274-B1CC-43DA-A0A4-F24E37BE71A0}
+	EndGlobalSection
+EndGlobal
